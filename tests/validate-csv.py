@@ -26,6 +26,7 @@ REQUIRED_PRESETS = {"Balanced", "Bass", "Treble"}
 VALID_CATEGORIES = {
 	"desktop_2.1",
 	"desktop_speakers",
+	"headphones",
 	"home_theater",
 	"laptop",
 	"micro_hifi",
